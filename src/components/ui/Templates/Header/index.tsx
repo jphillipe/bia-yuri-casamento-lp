@@ -22,7 +22,7 @@ const navLinks = [
 export function Header() {
   return (
     <header className="w-full bg-[url('/path-to-your/background-texture.png')] bg-repeat">
-      <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
+      <div className="container mx-auto flex h-20 items-center justify-between px-4">
         <Image src={logo} alt="Logo" className="h-12" />
 
         <nav className="hidden items-center gap-10 md:flex">
