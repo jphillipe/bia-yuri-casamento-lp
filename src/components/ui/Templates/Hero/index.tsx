@@ -1,4 +1,3 @@
-// src/components/ui/Templates/Hero/index.tsx
 import Image from 'next/image'
 import Link from 'next/link'
 import { Button } from '@/components/ui/button'
@@ -30,14 +29,14 @@ const carouselImages = [
 
 export function Hero() {
   return (
-    <section className="relative w-full overflow-hidden py-10 md:max-h-[calc(100vh-80px)]">
+    <section className="relative w-full overflow-hidden py-10 lg:max-h-[calc(100vh-80px)]">
       {/* Adicione justify-between aqui */}
-      <div className="container mx-auto grid grid-cols-1 items-center gap-8 px-4 md:grid-cols-2 md:justify-between">
-        <div className="order-2 flex max-w-[590px] flex-col items-center justify-center text-center md:order-1 md:text-left">
+      <div className="container mx-auto grid grid-cols-1 items-center gap-8 px-4 lg:grid-cols-2 lg:justify-between">
+        <div className="order-2 flex max-w-[590px] flex-col items-center justify-center text-center lg:order-1 lg:text-left">
           <p className="text-5xl font-bold tracking-widest text-gray-700 [text-shadow:0_5px_5px_rgba(0,0,0,0.30)]">
             Vamos dizer SIM!
           </p>
-          <h1 className="font-great-vibes mt-10 h-[200px] text-7xl text-[#286F96] md:text-8xl">
+          <h1 className="font-great-vibes mt-10 h-[200px] text-7xl text-[#286F96] lg:text-8xl">
             <span> Beatriz </span>
             <span className="font-aguafina-script relative top-12 -ml-7 text-8xl text-[#6766664D]">
               &
@@ -54,7 +53,7 @@ export function Hero() {
         </div>
 
         {/* Removi a cor de fundo de debug e ajustei o container da imagem */}
-        <div className="order-1 w-full max-w-[840px] justify-self-end md:order-2">
+        <div className="order-1 w-full max-w-[840px] justify-self-center lg:order-2 lg:justify-self-end">
           <Carousel
             className="w-full"
             opts={{
@@ -65,7 +64,7 @@ export function Hero() {
               {carouselImages.map((image, index) => (
                 <CarouselItem key={index}>
                   {/* Container da imagem ajustado */}
-                  <div className="relative h-[400px] w-full overflow-hidden rounded-tl-[100px] rounded-br-[100px] md:h-[720px] md:rounded-tl-[200px] md:rounded-br-[200px]">
+                  <div className="relative h-[400px] w-full overflow-hidden rounded-tl-[100px] rounded-br-[100px] lg:h-[720px] lg:rounded-tl-[200px] lg:rounded-br-[200px]">
                     <Image
                       src={image.src}
                       alt={image.alt}

@@ -11,21 +11,23 @@ import { Menu } from 'lucide-react'
 import logo from '@/assets/Logo/logo.svg'
 import Image from 'next/image'
 
+// Mantendo os links atualizados para usar IDs de âncora
 const navLinks = [
-  { href: '/nossa-historia', label: 'Nossa História' },
-  { href: '/save-the-date', label: 'Save the Date' },
-  { href: '/convite', label: 'Convite' },
-  { href: '/galeria', label: 'Galeria de Fotos' },
-  { href: '/confirmar-presenca', label: 'Confirme sua presença' },
+  { href: '#nossa-historia', label: 'Nossa História' },
+  { href: '#save-the-date', label: 'Save the Date' },
+  { href: '#galeria', label: 'Galeria de Fotos' },
+  { href: '#convite', label: 'Convite' },
 ]
 
 export function Header() {
   return (
+    // Estilos do header revertidos para o original do seu código
     <header className="w-full bg-[url('/path-to-your/background-texture.png')] bg-repeat">
       <div className="container mx-auto flex h-20 items-center justify-between px-4">
+        {/* Estilo da imagem revertido para o original */}
         <Image src={logo} alt="Logo" className="h-12" />
 
-        <nav className="hidden items-center gap-10 md:flex">
+        <nav className="hidden items-center gap-10 lg:flex">
           {navLinks.map((link) => (
             <Link
               key={link.href}
@@ -38,12 +40,13 @@ export function Header() {
         </nav>
         <Button
           variant="default"
-          className="hidden px-6 text-lg font-semibold md:flex"
+          className="hidden px-6 text-lg font-semibold lg:flex"
         >
-          <Link href="/lista-de-presentes">Acessar lista de presentes</Link>
+          {/* Mantendo a mudança no link do botão */}
+          <Link href="#lista-presentes">Confirmar presença</Link>
         </Button>
 
-        <div className="md:hidden">
+        <div className="lg:hidden">
           <Sheet>
             <SheetTrigger asChild>
               <div>
@@ -78,9 +81,8 @@ export function Header() {
                       variant="default"
                       className="w-full px-6 text-lg font-semibold"
                     >
-                      <Link href="/lista-de-presentes">
-                        Acessar lista de presentes
-                      </Link>
+                      {/* Mantendo a mudança no link do botão mobile */}
+                      <Link href="#lista-presentes">Confirmar presença</Link>
                     </Button>
                   </SheetClose>
                 </div>

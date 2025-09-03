@@ -141,3 +141,26 @@
     z-index: -1;
   }
 }
+
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth; /* Adicione esta linha */
+  }
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    position: relative;
+    z-index: 0;
+  }
+}
