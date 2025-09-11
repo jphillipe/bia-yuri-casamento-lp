@@ -9,16 +9,56 @@ import Lightbox from 'yet-another-react-lightbox' // 2. Importe o Lightbox
 import 'yet-another-react-lightbox/styles.css' // e seus estilos
 
 const galleryImages = [
-  { src: '/images/galeria/foto (1).jpg', alt: 'Foto 1' },
-  { src: '/images/galeria/foto (2).jpg', alt: 'Foto 2' },
-  { src: '/images/galeria/foto (3).jpg', alt: 'Foto 3' },
-  { src: '/images/galeria/foto (4).jpg', alt: 'Foto 4' },
-  { src: '/images/galeria/foto (5).jpg', alt: 'Foto 5' },
-  { src: '/images/galeria/foto (6).jpg', alt: 'Foto 6' },
-  { src: '/images/galeria/foto (7).jpg', alt: 'Foto 7' },
-  { src: '/images/galeria/foto (8).jpg', alt: 'Foto 8' },
-  { src: '/images/galeria/foto (9).jpg', alt: 'Foto 9' },
-  { src: '/images/galeria/foto (10).jpg', alt: 'Foto 10' },
+  {
+    src: '/images/galeria/foto (1).jpg',
+    alt: 'Foto 1',
+    objectPosition: 'center center',
+  },
+  {
+    src: '/images/galeria/foto (2).jpg',
+    alt: 'Foto 2',
+    objectPosition: 'center center',
+  },
+  {
+    src: '/images/galeria/foto (3).jpg',
+    alt: 'Foto 3',
+    objectPosition: 'center center',
+  },
+  {
+    src: '/images/galeria/foto (4).jpg',
+    alt: 'Foto 4',
+    objectPosition: 'center center',
+  },
+  {
+    src: '/images/galeria/foto (5).jpg',
+    alt: 'Foto 5',
+    objectPosition: 'center center',
+  },
+  {
+    src: '/images/galeria/foto (6).jpg',
+    alt: 'Foto 6',
+    objectPosition: 'center center',
+  },
+  {
+    src: '/images/galeria/foto (7).jpg',
+    alt: 'Foto 7',
+    objectPosition: 'center center',
+  },
+  {
+    src: '/images/galeria/foto (8).jpg',
+    alt: 'Foto 8',
+    objectPosition: 'center top',
+  },
+  {
+    src: '/images/galeria/foto (9).jpg',
+    alt: 'Foto 9',
+    objectPosition: 'center center',
+  },
+  {
+    src: '/images/galeria/foto (10).jpg',
+    alt: 'Foto 10',
+    objectPosition: 'center center',
+  },
 ]
 
 export function Galeria() {
@@ -65,6 +105,7 @@ export function Galeria() {
                   width={250}
                   height={250}
                   className="h-full w-full object-cover transition-transform duration-300 hover:scale-110"
+                  style={{ objectPosition: image.objectPosition }}
                 />
               </div>
             ))}
@@ -90,6 +131,7 @@ export function Galeria() {
                       width={250}
                       height={250}
                       className="h-full w-full object-cover transition-transform duration-300 hover:scale-110"
+                      style={{ objectPosition: image.objectPosition }}
                     />
                   </div>
                 )

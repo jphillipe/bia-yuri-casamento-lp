@@ -27,7 +27,7 @@ export default function Home() {
           <Galeria />
         </section>
 
-        <section id="confirmar-presenca">
+        <section id="lista-presentes">
           <Rsvp />
         </section>
       </main>

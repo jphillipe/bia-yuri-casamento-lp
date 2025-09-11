@@ -6,10 +6,9 @@ import Image from 'next/image'
 const footerLinks = [
   { href: '#save-the-date', label: 'Save The Date' },
   { href: '#galeria', label: 'Galeria de Fotos' },
-  { href: '#convite', label: 'Convite' },
+  // { href: '#convite', label: 'Convite' },
   { href: '#lista-presentes', label: 'Lista de Presentes' },
   { href: '#nossa-historia', label: 'Nossa História' },
-  { href: '#confirmar-presenca', label: 'Confirmação de Presença' },
 ]
 
 export function Footer() {
