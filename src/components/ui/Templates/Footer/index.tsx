@@ -7,6 +7,7 @@ const footerLinks = [
   { href: '#save-the-date', label: 'Save The Date' },
   { href: '#galeria', label: 'Galeria de Fotos' },
   // { href: '#convite', label: 'Convite' },
+
   { href: '#lista-presentes', label: 'Lista de Presentes' },
   { href: '#nossa-historia', label: 'Nossa História' },
 ]
