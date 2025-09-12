@@ -54,7 +54,7 @@ export const metadata: Metadata = {
       'Junte-se a nós na celebração do casamento de Bia e Yuri. Confirme sua presença, veja nossa galeria de fotos e conheça nossa história de amor.',
     images: [
       {
-        url: '/images/galeria/foto (1).jpg',
+        url: '/images/galeria/foto (2).jpg',
         width: 1200,
         height: 630,
         alt: 'Bia e Yuri - Foto do casal',
