@@ -11,23 +11,23 @@ export default function Home() {
   return (
     <>
       <Header />
-      <main>
+      <main role="main">
         <Hero />
 
         {/* IDs adicionados para a navegação */}
-        <section id="nossa-historia">
+        <section id="nossa-historia" aria-labelledby="nossa-historia-title">
           <NossaHistoria />
         </section>
 
-        <section id="save-the-date">
+        <section id="save-the-date" aria-labelledby="save-the-date-title">
           <SaveTheDate />
         </section>
 
-        <section id="galeria">
+        <section id="galeria" aria-labelledby="galeria-title">
           <Galeria />
         </section>
 
-        <section id="lista-presentes">
+        <section id="lista-presentes" aria-labelledby="lista-presentes-title">
           <Rsvp />
         </section>
       </main>
