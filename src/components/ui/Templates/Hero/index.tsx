@@ -1,6 +1,5 @@
 'use client'
 import Image from 'next/image'
-import Link from 'next/link'
 import { useState, useEffect } from 'react'
 import { Button } from '@/components/ui/button'
 import {
@@ -73,7 +72,9 @@ export function Hero() {
             className="mt-20 w-full px-8 py-6 text-2xl font-semibold"
             asChild
           >
-            <Link href="/lista-de-presentes">Acessar Lista de Presentes</Link>
+            <a href="https://linktr.ee/nosbiyu" target="_blank">
+              Acessar Lista de Presentes
+            </a>
           </Button>
         </div>
 
