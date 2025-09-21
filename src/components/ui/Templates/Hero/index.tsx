@@ -57,19 +57,28 @@ export function Hero() {
       {/* Adicione justify-between aqui */}
       <div className="container mx-auto grid grid-cols-1 items-center gap-8 px-4 lg:grid-cols-2 lg:justify-between">
         <div className="order-2 flex max-w-[590px] flex-col items-center justify-center text-center lg:order-1 lg:text-left">
-          <p className="text-5xl font-bold tracking-widest text-gray-700 [text-shadow:0_5px_5px_rgba(0,0,0,0.30)]">
-            Vamos dizer SIM!
-          </p>
-          <h1 className="font-great-vibes mt-10 h-[200px] text-7xl text-[#286F96] lg:text-8xl">
+          <h1 className="font-great-vibes h-[200px] text-7xl text-[#286F96] lg:text-8xl">
             <span> Beatriz </span>
             <span className="font-aguafina-script relative top-12 -ml-7 text-8xl text-[#6766664D]">
               &
             </span>
             <span className="relative top-24 -ml-6"> Yuri </span>
           </h1>
+          <p className="mt-8 text-3xl font-semibold text-gray-700">
+            Vamos casar
+          </p>
+          <p
+            className="mt-6 text-4xl tracking-wide text-gray-800"
+            style={{ fontFamily: 'Bona Nova SC, serif' }}
+          >
+            01 NOVEMBRO 2025
+          </p>
+          <p className="mt-4 text-3xl font-semibold text-gray-700">
+            Esperamos você!
+          </p>
           <Button
             variant="default"
-            className="mt-20 w-full px-8 py-6 text-2xl font-semibold"
+            className="mt-8 w-full px-8 py-6 text-2xl font-semibold"
             asChild
           >
             <a href="https://linktr.ee/nosbiyu" target="_blank">
